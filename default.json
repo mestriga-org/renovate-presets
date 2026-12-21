@@ -67,9 +67,9 @@
 			"matchDepTypes": "uses-with" ,
 			"matchManagers": "github-actions",
 			"matchDatasources": "docker",
-			"matchDepNames": "ghcr.io/zizmorcore/zizmor",
+			"matchPackageNames": "ghcr.io/zizmorcore/zizmor",
 			"overrideDatasource": "pypi",
-			"overrideDepName": "zizmor"
+			"overridePackageName": "zizmor"
 		}
 	],
 	"pinDigest": { "automerge": true },
