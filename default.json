@@ -64,6 +64,7 @@
 			]
 		},
 		{
+			"description": "Lookup zizmor version in pypi",
 			"matchDepTypes": "uses-with" ,
 			"matchManagers": "github-actions",
 			"matchDatasources": "docker",
