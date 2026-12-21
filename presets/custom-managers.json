@@ -34,6 +34,22 @@
 				"$append(jobs.*, runs).steps.($append($, parallel))[uses ~> /^Azure\\/powershell(@|$)/i].{ \"currentValue\": with.azPSVersion }"
 			],
 			"registryUrlTemplate": "https://www.powershellgallery.com/api/v2"
+		},
+		{
+			// TODO filter out 'latest' and 'prerelease'
+			"customType": "jsonata",
+			"datasourceTemplate": "pypi",
+			"depNameTemplate": "zizmor",
+			"depTypeTemplate": "uses-with",
+			"description": "Updates the version input of the zizmorcore/zizmor-action GHA.",
+			"fileFormat": "yaml",
+			"managerFilePatterns": [
+				"/^(workflow-templates|\\.(github|gitea|forgejo)/workflows)/[^/]+\\.ya?ml$/",
+				"/(^|/)action\\.ya?ml$/"
+			],
+			"matchStrings": [
+				"$append(jobs.*, runs).steps.($append($, parallel))[uses ~> /^zizmorcore\\/zizmor-action(@|$)/i].{ \"currentValue\": with.version }"
+			]
 		}
 	]
 }
