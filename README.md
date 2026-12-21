@@ -1,5 +1,6 @@
 ## TODO
 
+- update bicep.version in bicepconfig.json
 - fix grouping
 - get notifications from dashboard warnings
 - set "minimumReleaseAgeBehaviour" = "timestamp-required" for updates known to have timestamps
