@@ -62,6 +62,11 @@
 				"minor",
 				"major"
 			]
+		},
+		{
+			"matchDepTypes": "uses-with" ,
+			"matchManagers": "github-actions",
+			"matchDatasources": "docker"
 		}
 	],
 	"pinDigest": { "automerge": true },
