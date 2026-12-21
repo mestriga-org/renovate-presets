@@ -16,8 +16,10 @@
 		"/presets/opentofu",
 		"/presets/pnpm"
 	],
-	"dependencyDashboardLabels": ["dependencies"],
-	"dependencyDashboardOSVVulnerabilitySummary": "all",
+	"dependencyDashboard": {
+		"labels": ["dependencies"],
+		"osvVulnerabilitySummary": "all"
+	},
 	"lockFileMaintenance": {
 		"automerge": true,
 		"prHourlyLimit": 0
