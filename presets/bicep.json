@@ -18,7 +18,6 @@
 			"depNameTemplate": "Azure/bicep",
 			"depTypeTemplate": "uses-with",
 			"description": "Updates the input specifying the bicep version of the Azure/bicep-deploy and anthony-c-martin/setup-bicep GHAs.",
-			"extractVersionTemplate": "^v(?<version>.*)$",
 			"fileFormat": "yaml",
 			"managerFilePatterns": [
 				"/^(workflow-templates|\\.(github|gitea|forgejo)/workflows)/[^/]+\\.ya?ml$/",

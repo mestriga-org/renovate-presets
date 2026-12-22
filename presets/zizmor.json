@@ -3,7 +3,6 @@
 	"packageRules": [
 		{
 			"description": "Lookup zizmor version in pypi",
-			"extractVersion": "^v(?<version>.*)$",
 			"matchDepTypes": "uses-with" ,
 			"matchManagers": "github-actions",
 			"matchDatasources": "docker",
