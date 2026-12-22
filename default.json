@@ -3,6 +3,7 @@
 	"extends": [
 		// config:best-practices extends config:recommended with settings for pinning, abandonment, config migration and minimumReleaseAge
 		"config:best-practices",
+		"security:openssf-scorecard",
 		":automergeDigest",
 		":assignee(mestriga)",
 		// has repo config requirements: https://docs.renovatebot.com/configuration-options/#vulnerabilityalerts
@@ -10,6 +11,18 @@
 		":label(dependencies)", // same as Dependabot's default
 		":separateMultipleMajorReleases",
 		":timezone(America/Sao_Paulo)",
+		"customManagers:azurePipelinesVersions",
+		"customManagers:biomeVersions",
+		"customManagers:bitbucketPipelinesVersions",
+		"customManagers:dockerfileVersions",
+		"customManagers:githubActionsVersions",
+		"customManagers:gitlabPipelineVersions",
+		"customManagers:helmChartYamlAppVersions",
+		"customManagers:makefileVersions",
+		"customManagers:mavenPropertyVersions",
+		"customManagers:tfvarsVersions",
+		"customManagers:tsconfigNodeVersions",
+		"customManagers:valeVersions",
 		"/presets/bicep",
 		"/presets/cloudflare",
 		"/presets/opentofu",
