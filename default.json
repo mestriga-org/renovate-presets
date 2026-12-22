@@ -1,4 +1,3 @@
-// This is the organization's default preset.
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": [
@@ -6,19 +5,22 @@
 		"config:best-practices",
 		":automergeDigest",
 		":assignee(mestriga)",
-		":configMigration",
 		// has repo config requirements: https://docs.renovatebot.com/configuration-options/#vulnerabilityalerts
 		":enableVulnerabilityAlertsWithAdditionalLabel(security)",
 		":label(dependencies)", // same as Dependabot's default
 		":separateMultipleMajorReleases",
 		":timezone(America/Sao_Paulo)",
-		"/presets/custom-managers",
+		"/presets/bicep",
+		"/presets/cloudflare",
 		"/presets/opentofu",
-		"/presets/pnpm"
+		"/presets/pnpm",
+		"/presets/powershell",
+		"/presets/zizmor"
 	],
 	"dependencyDashboard": {
 		"labels": ["dependencies"],
-		"osvVulnerabilitySummary": "all"
+		"osvVulnerabilitySummary": "all",
+		"pinned": true
 	},
 	"lockFileMaintenance": {
 		"automerge": true,
@@ -49,30 +51,6 @@
 			"prBodyNotes": ["⚠️ Renovate's lock file maintenance functionality does not support validating Minimum Release Age, as the package manager performs the required changes to update package(s). Confirm whether your package manager perform its own validation for the Minimum Release Age of packages."],
 			"minimumReleaseAgeBehaviour": "timestamp-required",
 			"minimumReleaseAge": null
-		},
-		{
-			"groupName": "workers-sdk monorepo",
-			"matchSourceUrls": [
-				"https://github.com/cloudflare/cf",
-				"https://github.com/cloudflare/workers-sdk"
-			],
-			"matchUpdateTypes": [
-				"digest",
-				"patch",
-				"minor",
-				"major"
-			]
-		},
-		{
-			"description": "Lookup zizmor version in pypi",
-			"matchDepTypes": "uses-with" ,
-			"matchManagers": "github-actions",
-			"matchDatasources": "docker",
-			"matchDepNames": "ghcr.io/zizmorcore/zizmor",
-			"matchPackageNames": "ghcr.io/zizmorcore/zizmor",
-			"overrideDatasource": "pypi",
-			"overrideDepName": "zizmor",
-			"overridePackageName": "zizmor"
 		}
 	],
 	"pinDigest": { "automerge": true },

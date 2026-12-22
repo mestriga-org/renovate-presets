@@ -1,0 +1,18 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"packageRules": [
+		{
+			"groupName": "workers-sdk monorepo",
+			"matchSourceUrls": [
+				"https://github.com/cloudflare/cf",
+				"https://github.com/cloudflare/workers-sdk"
+			],
+			"matchUpdateTypes": [
+				"digest",
+				"patch",
+				"minor",
+				"major"
+			]
+		}
+	]
+}

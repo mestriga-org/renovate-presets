@@ -1,0 +1,16 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"packageRules": [
+		{
+			"description": "Lookup zizmor version in pypi",
+			"matchDepTypes": "uses-with" ,
+			"matchManagers": "github-actions",
+			"matchDatasources": "docker",
+			"matchDepNames": "ghcr.io/zizmorcore/zizmor",
+			"matchPackageNames": "ghcr.io/zizmorcore/zizmor",
+			"overrideDatasource": "pypi",
+			"overrideDepName": "zizmor",
+			"overridePackageName": "zizmor"
+		}
+	]
+}
