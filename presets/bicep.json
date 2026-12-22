@@ -2,6 +2,7 @@
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"customManagers": [
 		{
+			// TODO handle version ranges, specify versioningTemplate
 			"description": "Updates exact bicep version in bicepconfig.json files",
 			"customType": "jsonata",
 			"datasourceTemplate": "github-releases",
@@ -11,11 +12,13 @@
 			"matchStrings": [ "{ \"currentValue\": bicep.version }" ]
 		},
 		{
+			// TODO ignore 'latest'
 			"customType": "jsonata",
 			"datasourceTemplate": "github-releases",
 			"depNameTemplate": "Azure/bicep",
 			"depTypeTemplate": "uses-with",
 			"description": "Updates the input specifying the bicep version of the Azure/bicep-deploy and anthony-c-martin/setup-bicep GHAs.",
+			"extractVersionTemplate": "^v(?<version>.*)$",
 			"fileFormat": "yaml",
 			"managerFilePatterns": [
 				"/^(workflow-templates|\\.(github|gitea|forgejo)/workflows)/[^/]+\\.ya?ml$/",
