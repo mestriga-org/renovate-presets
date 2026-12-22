@@ -2,6 +2,15 @@
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"customManagers": [
 		{
+			"description": "Updates exact bicep version in bicepconfig.json files",
+			"customType": "jsonata",
+			"datasourceTemplate": "github-releases",
+			"depNameTemplate": "Azure/bicep",
+			"fileFormat": "json",
+			"managerFilePatterns": ["/(^|/)bicepconfig\\.json$/"],
+			"matchStrings": [ "{ \"currentValue\": bicep.version }" ]
+		},
+		{
 			"customType": "jsonata",
 			"datasourceTemplate": "github-releases",
 			"depNameTemplate": "Azure/bicep",
