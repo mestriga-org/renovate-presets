@@ -18,7 +18,7 @@ jobs:
     permissions: { statuses: read }
     uses: mestriga-org/public-workflows/.github/workflows/renovate-status-check.yml@main
   workflow-lint:
-    permissions: { contents: read }
+    permissions: { contents: read, id-token: write }
     uses: mestriga-org/public-workflows/.github/workflows/workflow-lint.yml@main
   ci:
     if: (!cancelled())
