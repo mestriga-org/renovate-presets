@@ -8,7 +8,7 @@
 			"matchDatasources": "docker",
 			"matchPackageNames": "ghcr.io/zizmorcore/zizmor",
 			"overrideDatasource": "pypi",
-			"overridePackageName": "zizmor"
-		}
-	]
+			"overridePackageName": "zizmor",
+		},
+	],
 }

@@ -28,16 +28,16 @@
 		"/presets/opentofu",
 		"/presets/pnpm",
 		"/presets/powershell",
-		"/presets/zizmor"
+		"/presets/zizmor",
 	],
 	"dependencyDashboard": {
 		"labels": ["dependencies"],
 		"osvVulnerabilitySummary": "all",
-		"pinned": true
+		"pinned": true,
 	},
 	"lockFileMaintenance": {
 		"automerge": true,
-		"prHourlyLimit": 0
+		"prHourlyLimit": 0,
 	},
 	// allows CalVer updates
 	"maxMajorIncrement": 100000,
@@ -48,14 +48,14 @@
 	"minimumReleaseAge": "3 days",
 	"minimumReleaseAgeBehaviour": "timestamp-optional",
 	"npm": {
-		"minimumReleaseAgeBehaviour": "timestamp-required"
+		"minimumReleaseAgeBehaviour": "timestamp-required",
 	},
 	"osvVulnerabilityAlerts": true,
 	"packageRules": [
 		{
 			"automerge": true,
 			"description": "Automerge non-breaking updates",
-			"matchJsonata": ["$not(isBreaking)"]
+			"matchJsonata": ["$not(isBreaking)"],
 		},
 		{
 			"description": "Do not require Minimum Release Age for update types that are controlled by the package manager",
@@ -63,13 +63,13 @@
 			// TODO determine if prBodyNotes are merged and deduplicate this note if needed
 			"prBodyNotes": ["⚠️ Renovate's lock file maintenance functionality does not support validating Minimum Release Age, as the package manager performs the required changes to update package(s). Confirm whether your package manager perform its own validation for the Minimum Release Age of packages."],
 			"minimumReleaseAgeBehaviour": "timestamp-required",
-			"minimumReleaseAge": null
-		}
+			"minimumReleaseAge": null,
+		},
 	],
 	"pinDigest": { "automerge": true },
 	"rangeStrategy": "bump",
 	"semanticCommits": "enabled",
 	"statusCheckWhen": {
-		"artifactError": "always"
-	}
+		"artifactError": "always",
+	},
 }

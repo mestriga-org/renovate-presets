@@ -9,7 +9,7 @@
 			"depNameTemplate": "Azure/bicep",
 			"fileFormat": "json",
 			"managerFilePatterns": ["/(^|/)bicepconfig\\.json$/"],
-			"matchStrings": [ "{ \"currentValue\": bicep.version }" ]
+			"matchStrings": [ "{ \"currentValue\": bicep.version }" ],
 		},
 		{
 			// TODO ignore 'latest'
@@ -21,13 +21,13 @@
 			"fileFormat": "yaml",
 			"managerFilePatterns": [
 				"/^(workflow-templates|\\.(github|gitea|forgejo)/workflows)/[^/]+\\.ya?ml$/",
-				"/(^|/)action\\.ya?ml$/"
+				"/(^|/)action\\.ya?ml$/",
 			],
 			"matchStrings": [
 				"$append(jobs.*, runs).steps.($append($, parallel))[uses ~> /^Azure\\/bicep-deploy(@|$)/i].{ \"currentValue\": with.'bicep-version' }",
 				"$append(jobs.*, runs).steps.($append($, parallel))[uses ~> /^anthony-c-martin\\/setup-bicep(@|$)/i].{ \"currentValue\": with.version }"
 			],
-			"versioningTemplate": "semver"
-		}
+			"versioningTemplate": "semver",
+		},
 	]
 }

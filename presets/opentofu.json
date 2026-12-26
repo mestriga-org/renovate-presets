@@ -5,7 +5,7 @@
 			"description": "Override default registry URL for the terraform-module and terraform-provider data sources in *.tofu files",
 			"matchDatasources": "terraform-{module,provider}",
 			"matchFileNames": ["**/*.tofu"],
-			"registryUrls": ["https://registry.opentofu.org"]
+			"registryUrls": ["https://registry.opentofu.org"],
 		},
 		{
 			// NOTE: overrideDepName made renovate run fail (2025-11-28)
@@ -14,7 +14,7 @@
 			"matchDepTypes": "required_version",
 			"matchFileNames": ["**/*.tofu"],
 			"matchManagers": "terraform",
-			"overridePackageName": "opentofu/opentofu"
+			"overridePackageName": "opentofu/opentofu",
 		},
 		{
 			// NOTE: did not try to set overrideDepName
@@ -22,7 +22,7 @@
 			"matchDepNames": "hashicorp/terraform",
 			"matchFileNames": ["/(^|/)\\.opentofu-version$/"],
 			"matchManagers": "terraform-version",
-			"overridePackageName": "opentofu/opentofu"
+			"overridePackageName": "opentofu/opentofu",
 		},
 		{
 			"groupName": "opentofu monorepo",
@@ -31,11 +31,11 @@
 				"digest",
 				"patch",
 				"minor",
-				"major"
+				"major",
 			]
 		}
 	],
 	"terraform-version": {
-		"managerFilePatterns": "/(^|/)\\.opentofu-version$/"
-	}
+		"managerFilePatterns": "/(^|/)\\.opentofu-version$/",
+	},
 }
