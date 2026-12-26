@@ -8,7 +8,6 @@
 			"registryUrls": ["https://registry.opentofu.org"],
 		},
 		{
-			// NOTE: overrideDepName made renovate run fail (2025-11-28)
 			"description": "Override package name for required_version terraform dependencies in *.tofu files.",
 			"matchDepNames": "hashicorp/terraform",
 			"matchDepTypes": "required_version",
@@ -17,7 +16,6 @@
 			"overridePackageName": "opentofu/opentofu",
 		},
 		{
-			// NOTE: did not try to set overrideDepName
 			"description": "Override package name for terraform-version dependencies in .opentofu-version files.",
 			"matchDepNames": "hashicorp/terraform",
 			"matchFileNames": ["/(^|/)\\.opentofu-version$/"],
